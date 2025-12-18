@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BankPro - Account Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <div class="nav-left">
+                <div class="logo">BankPro</div>
+            </div>
+            <div class="nav-center">
+                <a href="accounts.html">Accounts</a>
+                <a href="transactions.html">Transactions</a>
+            </div>
+            <div class="nav-right">
+                <span>🔍</span>
+                <span>👤</span>
+            </div>
+        </div>
+
+        <div class="banner">
+            <div class="container banner-content">
+                <div class="banner-title">BankPro</div>
+                <div class="banner-subtitle">Manage Your Accounts</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Layout: Filters + Accounts -->
+    <main class="container main-layout">
+        <!-- Filters Section -->
+        <aside class="filters">
+            <!-- Filter by Account Type -->
+            <div class="filter-section">
+                <h3>Filter by Account Type</h3>
+                <label>
+                    <input type="checkbox"> Savings Account
+                </label>
+                <label>
+                    <input type="checkbox"> Current Account
+                </label>
+                <label>
+                    <input type="checkbox"> Fixed Deposit
+                </label>
+                <label>
+                    <input type="checkbox"> Salary Account
+                </label>
+            </div>
+
+            <!-- Filter by Status -->
+            <div class="filter-section">
+                <h3>Filter by Status</h3>
+                <label>
+                    <input type="radio" name="status"> Active
+                </label>
+                <label>
+                    <input type="radio" name="status"> Inactive
+                </label>
+            </div>
+
+            <!-- Search Account -->
+            <div class="filter-section">
+                <h3>Search Account</h3>
+                <input type="text" placeholder="Search by name or number">
+            </div>
+        </aside>
+
+        <!-- Accounts List Section -->
+        <section class="accounts-section">
+            <h2 class="section-title">Account Overview</h2>
+
+            <div class="accounts-grid">
+                <!-- Account Card 1 -->
+                <article class="account-card">
+                    <h3>Rahul Sharma</h3>
+                    <p class="account-meta">Account No: 1234567890</p>
+                    <p class="account-meta">Balance: ₹ 75,000.00</p>
+                    <p class="account-status status-active">Status: Active</p>
+
+                    <div class="view-details-wrapper">
+                        <a href="single-account.html" class="view-details-btn">View Details</a>
+                    </div>
+                </article>
+
+                <!-- Account Card 2 -->
+                <article class="account-card">
+                    <h3>Anita Verma</h3>
+                    <p class="account-meta">Account No: 9876543210</p>
+                    <p class="account-meta">Balance: ₹ 1,25,500.50</p>
+                    <p class="account-status status-active">Status: Active</p>
+
+                    <div class="view-details-wrapper">
+                        <a href="single-account.html" class="view-details-btn">View Details</a>
+                    </div>
+                </article>
+
+                <!-- Account Card 3 -->
+                <article class="account-card">
+                    <h3>Vikas Singh</h3>
+                    <p class="account-meta">Account No: 4567891230</p>
+                    <p class="account-meta">Balance: ₹ 5,000.00</p>
+                    <p class="account-status status-inactive">Status: Inactive</p>
+
+                    <div class="view-details-wrapper">
+                        <a href="single-account.html" class="view-details-btn">View Details</a>
+                    </div>
+                </article>
+
+                <!-- Account Card 4 -->
+                <article class="account-card">
+                    <h3>Priya Nair</h3>
+                    <p class="account-meta">Account No: 1122334455</p>
+                    <p class="account-meta">Balance: ₹ 2,15,000.00</p>
+                    <p class="account-status status-active">Status: Active</p>
+
+                    <div class="view-details-wrapper">
+                        <a href="single-account.html" class="view-details-btn">View Details</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Partner Banks Section -->
+    <section class="partner-section">
+        <div class="container">
+            <h2 class="section-title">Partner Banks</h2>
+            <div class="partner-container">
+                <div class="partner-track">
+                    <div class="partner-logo">BankOne</div>
+                    <div class="partner-logo">SecureFin</div>
+                    <div class="partner-logo">MoneyPlus</div>
+                    <div class="partner-logo">CityBank</div>
+                    <div class="partner-logo">TrustLine</div>
+                    <!-- Repeated for smooth sliding effect -->
+                    <div class="partner-logo">BankOne</div>
+                    <div class="partner-logo">SecureFin</div>
+                    <div class="partner-logo">MoneyPlus</div>
+                    <div class="partner-logo">CityBank</div>
+                    <div class="partner-logo">TrustLine</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container newsletter-content">
+            <h2>NEWSLETTER</h2>
+            <p>Stay updated with the latest offers, features and security alerts from BankPro.</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="service-cards">
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Secure Banking</h3>
+                    <p>Advanced encryption and multi-factor authentication to keep your money safe.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎧</div>
+                    <h3>24x7 Support</h3>
+                    <p>Dedicated customer care team to assist you anytime, anywhere.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Fast Transactions</h3>
+                    <p>Instant fund transfers and real-time transaction alerts for your peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <span class="footer-logo-box">BANKPRO</span>
+                <p style="margin-top:0.5rem; font-size:0.85rem;">A simple static banking dashboard prototype.</p>
+            </div>
+            <div class="footer-social">
+                <span>📘</span>
+                <span>🐦</span>
+                <span>▶️</span>
+                <span>🔗</span>
+                <span>📸</span>
+            </div>
+            <div class="footer-contact">
+                <p>Address: 123 FinTech Street, Hyderabad, India</p>
+                <p>Phone: +91-98765-43210</p>
+                <p>Email: support@bankpro.com</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

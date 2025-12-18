@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BankPro - Account Details</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <div class="nav-left">
+                <div class="logo">BankPro</div>
+            </div>
+            <div class="nav-center">
+                <a href="accounts.html">Accounts</a>
+                <a href="transactions.html">Transactions</a>
+            </div>
+            <div class="nav-right">
+                <span>🔍</span>
+                <span>👤</span>
+            </div>
+        </div>
+
+        <div class="banner">
+            <div class="container banner-content">
+                <div class="banner-title">BankPro</div>
+                <div class="banner-subtitle">Account Details</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Single Account Info Section -->
+    <main class="container single-account-section">
+        <section class="single-account-card">
+            <h2 class="section-title">Account Information</h2>
+
+            <div class="single-account-grid">
+                <p><span class="label">Account Holder:</span> Rahul Sharma</p>
+                <p><span class="label">Account Number:</span> 1234567890</p>
+                <p><span class="label">Account Type:</span> Savings Account</p>
+                <p><span class="label">Current Balance:</span> ₹ 75,000.00</p>
+                <p><span class="label">Status:</span> Active</p>
+                <p><span class="label">Created On:</span> 2020-04-15</p>
+            </div>
+
+            <!-- Static account actions -->
+            <div class="account-actions">
+                <button>Deposit</button>
+                <button>Withdraw</button>
+                <button>Transfer</button>
+                <button>Download Statement</button>
+            </div>
+        </section>
+
+        <!-- Transaction List Section -->
+        <section class="transactions-section">
+            <div class="transactions-table-wrapper">
+                <h2 class="section-title" style="margin-bottom:1rem;">Transaction History</h2>
+                <table class="transactions-table">
+                    <thead>
+                        <tr>
+                            <th>Txn ID</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>TXN001</td>
+                            <td>DEPOSIT</td>
+                            <td>₹ 1,000.00</td>
+                            <td>2025-01-01</td>
+                            <td><span class="badge badge-success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>TXN002</td>
+                            <td>WITHDRAW</td>
+                            <td>₹ 500.00</td>
+                            <td>2025-01-03</td>
+                            <td><span class="badge badge-success">SUCCESS</span></td>
+                        </tr>
+                        <tr>
+                            <td>TXN003</td>
+                            <td>TRANSFER</td>
+                            <td>₹ 200.00</td>
+                            <td>2025-01-05</td>
+                            <td><span class="badge badge-success">SUCCESS</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Partner Banks Section -->
+    <section class="partner-section">
+        <div class="container">
+            <h2 class="section-title">Partner Banks</h2>
+            <div class="partner-container">
+                <div class="partner-track">
+                    <div class="partner-logo">BankOne</div>
+                    <div class="partner-logo">SecureFin</div>
+                    <div class="partner-logo">MoneyPlus</div>
+                    <div class="partner-logo">CityBank</div>
+                    <div class="partner-logo">TrustLine</div>
+                    <!-- Repeated for smooth sliding effect -->
+                    <div class="partner-logo">BankOne</div>
+                    <div class="partner-logo">SecureFin</div>
+                    <div class="partner-logo">MoneyPlus</div>
+                    <div class="partner-logo">CityBank</div>
+                    <div class="partner-logo">TrustLine</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container newsletter-content">
+            <h2>NEWSLETTER</h2>
+            <p>Get monthly statements, offers and security tips directly in your inbox.</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="service-cards">
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Secure Banking</h3>
+                    <p>Latest security standards to protect your financial data 24x7.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎧</div>
+                    <h3>24x7 Support</h3>
+                    <p>Chat, call or email our support team whenever you need help.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Fast Transactions</h3>
+                    <p>Enjoy near-instant transfers and quick settlement times.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <span class="footer-logo-box">BANKPRO</span>
+                <p style="margin-top:0.5rem; font-size:0.85rem;">Account details page for the BankPro mini project.</p>
+            </div>
+            <div class="footer-social">
+                <span>📘</span>
+                <span>🐦</span>
+                <span>▶️</span>
+                <span>🔗</span>
+                <span>📸</span>
+            </div>
+            <div class="footer-contact">
+                <p>Address: 123 FinTech Street, Hyderabad, India</p>
+                <p>Phone: +91-98765-43210</p>
+                <p>Email: support@bankpro.com</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
